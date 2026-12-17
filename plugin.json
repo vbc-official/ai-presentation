@@ -1,0 +1,18 @@
+{
+  "name": "ai-presentation",
+  "displayName": "AI Presentation (AI-07) — Tạo slide thuyết trình từ dàn ý hoặc tài liệu",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-presentation",
+  "homepage": "https://github.com/vbc-official/ai-presentation",
+  "description": "Tạo slide thuyết trình từ dàn ý hoặc tài liệu. Dành cho Sinh viên, doanh nghiệp.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Người dùng muốn chuyển đổi bài tiểu luận, khóa luận, báo cáo kinh doanh, proposal hoặc tài liệu PDF/Word thành deck thuyết trình",
+    "Người dùng cần xây dựng slide pitch deck, báo cáo kết quả quý (QBR), bài giảng đào tạo nội bộ hoặc thuyết trình môn học",
+    "Người dùng có sẵn nội dung nhưng slide bị \"tường chữ\" (wall of text), thiếu điểm nhấn thị giác hoặc không biết chọn biểu đồ nào cho số liệu"
+  ]
+}
