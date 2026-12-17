@@ -51,22 +51,11 @@ Copy `skills/ai-presentation/` into `~/.gemini/config/skills/`, `~/.claude/skill
 
 1. **Structured AI Execution:** Loads the full operating manual in `skills/ai-presentation/SKILL.md` and bilingual templates in `skills/ai-presentation/references/templates.md`.
 2. **Input Schema Validation:** Validates required context fields (`goal`, `context`, `audience`, `outputFormat`) before execution.
-3. **5-Language CLI Tooling (`scripts/`):** Ships ready-to-run utilities in **Python, TypeScript, JavaScript, Shell, and PowerShell**.
 
 ### Sample Prompts / Câu lệnh mẫu
 - *"Người dùng muốn chuyển đổi bài tiểu luận, khóa luận, báo cáo kinh doanh, proposal hoặc tài liệu PDF/Word thành deck thuyết trình"*
 - *"Người dùng cần xây dựng slide pitch deck, báo cáo kết quả quý (QBR), bài giảng đào tạo nội bộ hoặc thuyết trình môn học"*
 - *"Người dùng có sẵn nội dung nhưng slide bị "tường chữ" (wall of text), thiếu điểm nhấn thị giác hoặc không biết chọn biểu đồ nào cho số liệu"*
-
-## Multi-Language CLI Runners (`scripts/`)
-
-| Language | File | Sample Commands |
-| :--- | :--- | :--- |
-| **Python** | `scripts/run_skill.py` | `python scripts/run_skill.py --template input.json` / `--validate input.json` |
-| **TypeScript** | `scripts/skill_runner.ts` | `node scripts/skill_runner.ts --validate input.json` |
-| **JavaScript** | `scripts/validate_skill.js` | `node scripts/validate_skill.js --template input.json` |
-| **Shell (Bash)** | `scripts/quickstart.sh` | `bash scripts/quickstart.sh --info` |
-| **PowerShell** | `scripts/Invoke-Skill.ps1` | `pwsh -File scripts/Invoke-Skill.ps1 -Mode Info` |
 
 ---
 
