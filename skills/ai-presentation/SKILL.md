@@ -14,6 +14,8 @@ metadata:
 
 # AI Presentation - Thiết Kế Dàn Ý & Nội Dung Slide Thuyết Trình
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Biến tài liệu dài, báo cáo thô hoặc ý tưởng rời rạc thành bộ slide mạch lạc, thuyết phục, sẵn sàng đưa vào PowerPoint, Google Slides, Canva hoặc Marp/Reveal.js.
 
 ## Khi nào kích hoạt (When to Use)
