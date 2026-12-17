@@ -1,6 +1,6 @@
-# AI Presentation (`AI-07`)
+# AI Presentation
 
-> **Tạo slide thuyết trình từ dàn ý hoặc tài liệu.** — Dành cho **Sinh viên, doanh nghiệp** | Phân nhóm: **Ưu tiên #8 (AI Presentation)** | Danh mục: `Popular, Design, Documents, Education`
+> **Tạo slide thuyết trình từ dàn ý hoặc tài liệu.** - Dành cho **Sinh viên, doanh nghiệp** | Phân nhóm: **Ưu tiên #8 (AI Presentation)** | Danh mục: `Popular, Design, Documents, Education`
 
 Tạo slide thuyết trình từ dàn ý hoặc tài liệu.
 
@@ -16,12 +16,17 @@ Tạo slide thuyết trình từ dàn ý hoặc tài liệu.
 
 ## Quy trình thực hiện (Workflow)
 
-1. Khai thác ngữ cảnh & thực thi theo chuẩn `AI Presentation`.
+1. Xác định xương sống câu chuyện (Storyline Framing)
+2. Phân bổ nhịp độ & Quy tắc 1-Ý / 6x6
+3. Chọn Layout Taxonomy phù hợp cho từng slide
+4. Thiết kế thị giác & Độ tương phản (Visual Hierarchy & Contrast)
+5. Viết Speaker Notes & Canh thời gian (Timing)
+6. Kiểm tra Lỗi Phổ Biến Trước Khi Trình Chiếu
 
 ## Tài liệu bên trong
 
-- [skills/ai-presentation/SKILL.md](./skills/ai-presentation/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-presentation/references/templates.md](./skills/ai-presentation/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-presentation/SKILL.md](./skills/ai-presentation/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-presentation/references/templates.md](./skills/ai-presentation/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -43,5 +48,5 @@ Chép thư mục `skills/ai-presentation/` vào thư mục skills tương ứng 
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

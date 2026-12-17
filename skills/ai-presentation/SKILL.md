@@ -12,7 +12,7 @@ metadata:
   version: "1.0.0"
 ---
 
-# AI Presentation — Thiết Kế Dàn Ý & Nội Dung Slide Thuyết Trình
+# AI Presentation - Thiết Kế Dàn Ý & Nội Dung Slide Thuyết Trình
 
 Biến tài liệu dài, báo cáo thô hoặc ý tưởng rời rạc thành bộ slide mạch lạc, thuyết phục, sẵn sàng đưa vào PowerPoint, Google Slides, Canva hoặc Marp/Reveal.js.
 
@@ -30,7 +30,7 @@ Nếu người dùng chưa cung cấp đủ thông tin, hỏi tối đa 3 câu n
 | :--- | :---: | :--- |
 | Chủ đề / Tài liệu nguồn | Có | Yêu cầu người dùng dán dàn ý, văn bản hoặc tóm tắt mục tiêu |
 | Đối tượng người nghe (Audience) | Không | Lãnh đạo/Khách hàng (nếu doanh nghiệp) hoặc Giảng viên/Hội đồng (nếu học thuật) |
-| Thời lượng & Số lượng slide | Không | 10–12 slide cho bài nói 10–15 phút (~1–1.5 phút/slide) |
+| Thời lượng & Số lượng slide | Không | 10-12 slide cho bài nói 10-15 phút (~1-1.5 phút/slide) |
 | Mục tiêu hành động (CTA) | Không | Thuyết phục phê duyệt đề xuất hoặc tổng kết kiến thức cốt lõi |
 | Tỷ lệ khung hình & Tone | Không | Widescreen 16:9; Tone chuyên nghiệp, súc tích, hướng dữ liệu |
 
@@ -44,49 +44,49 @@ Nếu người dùng chưa cung cấp đủ thông tin, hỏi tối đa 3 câu n
   - *Answer*: Giải pháp hoặc luận điểm trung tâm.
 - Tổ chức toàn bộ các slide thân bài theo **Pyramid Principle** (Nguyên lý Kim tự tháp):
   - Đưa kết luận quan trọng nhất lên tiêu đề slide dưới dạng **Action Title** (một câu hoàn chỉnh có chủ ngữ + động từ + kết quả, không dùng tiêu đề danh từ chung chung).
-  - Bên dưới chỉ giữ 2–4 luận điểm hoặc bằng chứng dữ liệu hỗ trợ trực tiếp cho tiêu đề đó.
+  - Bên dưới chỉ giữ 2-4 luận điểm hoặc bằng chứng dữ liệu hỗ trợ trực tiếp cho tiêu đề đó.
 
 ### Bước 2: Phân bổ nhịp độ & Quy tắc 1-Ý / 6x6
 - **1-Idea-Per-Slide**: Mỗi slide chỉ truyền tải đúng 1 thông điệp cốt lõi. Nếu một slide có 2 ý lớn ngang hàng, tách thành 2 slide riêng biệt.
-- **Quy tắc 6x6**: Tối đa 6 gạch đầu dòng mỗi slide, mỗi dòng tối đa 6–8 từ (ngoại trừ trích dẫn nguyên văn hoặc công thức).
+- **Quy tắc 6x6**: Tối đa 6 gạch đầu dòng mỗi slide, mỗi dòng tối đa 6-8 từ (ngoại trừ trích dẫn nguyên văn hoặc công thức).
 - **Cô đọng văn xuôi**: Chuyển mọi đoạn văn dài thành cụm từ khóa, thẻ số liệu nổi bật (*Big Number*) hoặc sơ đồ quan hệ.
 
 ### Bước 3: Chọn Layout Taxonomy phù hợp cho từng slide
-Luân phiên sử dụng tối thiểu 3–4 loại layout trong một deck theo bảng chuẩn:
+Luân phiên sử dụng tối thiểu 3-4 loại layout trong một deck theo bảng chuẩn:
 
 | Loại Layout | Khi nào sử dụng | Thành phần thị giác khuyến nghị |
 | :--- | :--- | :--- |
 | **Title Slide** | Mở đầu bộ slide | Tên đề tài (≤10 từ), phụ đề giá trị, tên người trình bày & ngày |
-| **Agenda / Roadmap** | Giới thiệu cấu trúc bài nói | 3–5 chặng đánh số thứ tự, làm nổi bật phần đang nói |
+| **Agenda / Roadmap** | Giới thiệu cấu trúc bài nói | 3-5 chặng đánh số thứ tự, làm nổi bật phần đang nói |
 | **2-Column Comparison** | So sánh Trước/Sau, Vấn đề/Giải pháp | Hai cột đối xứng, icon phân biệt, màu nhấn cho phương án đề xuất |
 | **Data Chart / Big Number** | Chứng minh bằng số liệu | Line (xu hướng), Bar/Column (so sánh), Pie/Donut (≤4 phần), Waterfall (tăng/giảm) |
-| **Timeline / Process** | Lộ trình triển khai hoặc quy trình | Trục ngang 3–5 mốc thời gian kèm kết quả đầu ra (*Deliverable*) mỗi mốc |
+| **Timeline / Process** | Lộ trình triển khai hoặc quy trình | Trục ngang 3-5 mốc thời gian kèm kết quả đầu ra (*Deliverable*) mỗi mốc |
 | **Summary / CTA** | Kết thúc bài thuyết trình | Tóm tắt 3 điểm đọng lại (*Key Takeaways*) + Hành động tiếp theo (Ai - Làm gì - Khi nào) |
 
 ### Bước 4: Thiết kế thị giác & Độ tương phản (Visual Hierarchy & Contrast)
 - **Quy tắc màu 60-30-10**: 60% màu nền trung tính (trắng/xám rất nhạt hoặc xanh đen đậm), 30% màu chữ/khối phụ, 10% màu nhấn (*Accent Color*) dành riêng cho số liệu hoặc từ khóa quan trọng.
-- **Chuẩn tiếp cận (WCAG AA ≥ 4.5:1)**: Tránh đặt chữ xám nhạt trên nền trắng, chữ vàng trên nền sáng, hoặc chữ trực tiếp lên ảnh nền mà không có lớp phủ tối/sáng (*overlay* 60–80%).
-- **Phân cấp cỡ chữ**: Tiêu đề slide 28–36pt (Bold), Tiêu đề khối 20–24pt, Nội dung 18–22pt, Chú thích nguồn dữ liệu ≥ 12–14pt.
+- **Chuẩn tiếp cận (WCAG AA ≥ 4.5:1)**: Tránh đặt chữ xám nhạt trên nền trắng, chữ vàng trên nền sáng, hoặc chữ trực tiếp lên ảnh nền mà không có lớp phủ tối/sáng (*overlay* 60-80%).
+- **Phân cấp cỡ chữ**: Tiêu đề slide 28-36pt (Bold), Tiêu đề khối 20-24pt, Nội dung 18-22pt, Chú thích nguồn dữ liệu ≥ 12-14pt.
 
 ### Bước 5: Viết Speaker Notes & Canh thời gian (Timing)
 - Với mỗi slide, viết lời dẫn theo văn nói tự nhiên (giải thích ngữ cảnh và câu chuyện đằng sau số liệu, **không** đọc lặp lại nguyên văn chữ trên slide).
 - Ghi rõ mốc thời gian dự kiến cho từng slide (ví dụ `[01:15]`) và thêm một câu **Transition** ở cuối để nối mượt sang slide kế tiếp.
 - Tham khảo phân bổ thời lượng chuẩn theo độ dài bài thuyết trình:
-  - **5 phút (5–7 slide)**: Mở đầu SCQA 45s → Vấn đề & Bằng chứng 1m30s → Giải pháp 1m45s → Kết luận & CTA 1m.
-  - **10–15 phút (10–12 slide)**: Mở đầu 1m30s → Phân tích 3m → Giải pháp & So sánh 4m → Lộ trình 2m → Tổng kết & Q&A 2–3m.
-  - **30 phút (18–22 slide)**: Chia thành 3 chương rõ ràng, cứ sau mỗi 5–6 slide có 1 slide chuyển chương (*Section Divider*) để giữ nhịp tập trung.
+  - **5 phút (5-7 slide)**: Mở đầu SCQA 45s → Vấn đề & Bằng chứng 1m30s → Giải pháp 1m45s → Kết luận & CTA 1m.
+  - **10-15 phút (10-12 slide)**: Mở đầu 1m30s → Phân tích 3m → Giải pháp & So sánh 4m → Lộ trình 2m → Tổng kết & Q&A 2-3m.
+  - **30 phút (18-22 slide)**: Chia thành 3 chương rõ ràng, cứ sau mỗi 5-6 slide có 1 slide chuyển chương (*Section Divider*) để giữ nhịp tập trung.
 
 ### Bước 6: Kiểm tra Lỗi Phổ Biến Trước Khi Trình Chiếu
 - **Bẫy "Đọc Slide"**: Nếu speaker notes giống >50% chữ trên slide, cần rút gọn chữ trên slide xuống chỉ còn từ khóa.
 - **Bẫy "Biểu đồ quá tải"**: Loại bỏ đường lưới (*gridlines*) đậm, khung viền thừa (*chartjunk*) và chỉ dán nhãn dữ liệu (*data labels*) cho điểm quan trọng nhất.
-- **Bẫy "Thiếu Q&A Buffer"**: Luôn chuẩn bị 2–3 *Appendix Slides* (số liệu chi tiết, bảng ngân sách, kiến trúc kỹ thuật) đặt sau slide CTA để trả lời câu hỏi xoáy của hội đồng/khách hàng.
+- **Bẫy "Thiếu Q&A Buffer"**: Luôn chuẩn bị 2-3 *Appendix Slides* (số liệu chi tiết, bảng ngân sách, kiến trúc kỹ thuật) đặt sau slide CTA để trả lời câu hỏi xoáy của hội đồng/khách hàng.
 
 ## Cấu trúc đầu ra (Output Deliverable Blueprint)
 Trình bày kết quả theo thứ tự sau để người dùng dễ đọc và copy ngay vào công cụ làm slide:
 1. **Tóm tắt chiến lược Deck**: Đối tượng người nghe, Thông điệp cốt lõi (1 câu), Cấu trúc SCQA, Tổng thời lượng, Bảng màu (mã Hex) & Cặp Font gợi ý.
 2. **Mục lục nhanh (Slide Map)**: Bảng tổng hợp `Slide # | Action Title | Layout | Thời lượng`.
 3. **Chi tiết từng Slide (Slide-by-Slide Blueprint)**:
-   - **Slide N — [Action Title dạng kết luận]**
+   - **Slide N - [Action Title dạng kết luận]**
    - **Layout**: (ví dụ: *2-Column Comparison*)
    - **Nội dung trên slide (On-slide Copy)**: Bullet ngắn chuẩn 6x6 hoặc bảng/số liệu.
    - **Gợi ý hình ảnh / Biểu đồ (Visual Prompt)**: Mô tả ảnh minh họa, icon hoặc loại biểu đồ cần vẽ.
