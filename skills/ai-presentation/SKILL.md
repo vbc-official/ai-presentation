@@ -1,15 +1,7 @@
 ---
 name: ai-presentation
-description: Tạo bộ slide thuyết trình chuyên nghiệp từ dàn ý, tài liệu thô hoặc ý tưởng ban đầu với cấu trúc kể chuyện SCQA/Pyramid Principle, bố cục đa dạng, speaker notes và chuẩn thị giác.
-metadata:
-  code: AI-07
-  title: "AI Presentation"
-  group: "Tiềm năng"
-  priority: 8
-  target_users: "Sinh viên, doanh nghiệp"
-  score: 5
-  menu_categories: ["Popular", "Design", "Documents", "Education"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Presentation: Tạo bộ slide thuyết trình chuyên nghiệp từ dàn ý, tài liệu thô hoặc ý tưởng ban đầu với cấu trúc kể chuyện SCQA/Pyramid Principle, bố cục đa dạng, speaker notes và chuẩn thị giác.
 ---
 
 # AI Presentation - Thiết Kế Dàn Ý & Nội Dung Slide Thuyết Trình

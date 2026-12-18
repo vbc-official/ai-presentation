@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-presentation",
-  "homepage": "https://github.com/vbc-official/ai-presentation",
+  "homepage": "https://github.com/vbc-official",
   "description": "Create slide decks from outlines or documents. Tạo slide thuyết trình từ dàn ý hoặc tài liệu. Target: Students, Businesses / Sinh viên, doanh nghiệp.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
