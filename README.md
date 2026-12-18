@@ -57,6 +57,14 @@ Copy `skills/ai-presentation/` into `~/.gemini/config/skills/`, `~/.claude/skill
 - *"Người dùng cần xây dựng slide pitch deck, báo cáo kết quả quý (QBR), bài giảng đào tạo nội bộ hoặc thuyết trình môn học"*
 - *"Người dùng có sẵn nội dung nhưng slide bị "tường chữ" (wall of text), thiếu điểm nhấn thị giác hoặc không biết chọn biểu đồ nào cho số liệu"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Create slide decks from outlines or documents
+- **Target Audience:** Students, Businesses
+- **Operating Manual:** See [skills/ai-presentation/SKILL.md](./skills/ai-presentation/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-presentation to create slide decks from outlines or documents."*
+
 ---
 
 ## License / Giấy phép

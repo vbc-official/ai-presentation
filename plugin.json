@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-presentation",
   "homepage": "https://github.com/vbc-official",
-  "description": "Create slide decks from outlines or documents. Tạo slide thuyết trình từ dàn ý hoặc tài liệu. Target: Students, Businesses / Sinh viên, doanh nghiệp.",
+  "description": "Create slide decks from outlines or documents | Tạo slide thuyết trình từ dàn ý hoặc tài liệu",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Người dùng muốn chuyển đổi bài tiểu luận, khóa luận, báo cáo kinh doanh, proposal hoặc tài liệu PDF/Word thành deck thuyết trình",

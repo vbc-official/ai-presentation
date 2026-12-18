@@ -1,7 +1,7 @@
 ---
 name: ai-presentation
 description: >-
-  Use when applying AI Presentation: Tạo bộ slide thuyết trình chuyên nghiệp từ dàn ý, tài liệu thô hoặc ý tưởng ban đầu với cấu trúc kể chuyện SCQA/Pyramid Principle, bố cục đa dạng, speaker notes và chuẩn thị giác.
+  Use when you need to create slide decks from outlines or documents | Kích hoạt khi cần tạo slide thuyết trình từ dàn ý hoặc tài liệu.
 ---
 
 # AI Presentation - Thiết Kế Dàn Ý & Nội Dung Slide Thuyết Trình
